@@ -10,3 +10,4 @@ Read our guides about [dancer shoes](https://latindanceshoes.com.au/shoes/dancer
 
 ## Dance Video of dancers wearing Latin Dance Shoes Australia Shoes
 Aleksandra wearing [Salsa Shoes Melbourne](https://latindanceshoes.com.au/aleksandra-dancing-bachata-with-our-salsa-shoes-melbourne)
+Jingle bell Rock by Umeko wearing [Black Knee High Boots](https://latindanceshoes.com.au/umeko-wearing-black-knee-high-boots-while-dancing-on-jingle-bell-rock-twerking) from Latin Dance Shoes Australia
