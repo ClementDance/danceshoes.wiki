@@ -7,6 +7,7 @@ Read our guides about [dancer shoes](https://latindanceshoes.com.au/shoes/dancer
 
 ## Latest Guides:
 [Best Shoes for salsa dancing](https://latindanceshoes.com.au/shoes/dancer-shoes/salsa-dancing-shoes/best-shoes-for-salsa-dancing)
+[Buying Salsa Shoes women](https://latindanceshoes.com.au/shoes/dancer-shoes/salsa-dancing-shoes/buying-salsa-shoes-women)
 
 ## Dance Video of dancers wearing Latin Dance Shoes Australia Shoes
 Aleksandra wearing [Salsa Shoes Melbourne](https://latindanceshoes.com.au/aleksandra-dancing-bachata-with-our-salsa-shoes-melbourne)
